@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import {
   ShoppingCart,
   User,
@@ -85,8 +85,8 @@ const CartItem = ({ name, price, quantity, image }) => {
 
 const SuccessMessage = ({ onReset }) => {
   return (
-    <div className="max-w-md mx-auto text-center">
-      <div className="w-20 h-20 mx-auto mb-6 bg-green-100 dark:bg-green-900/30 rounded-full flex items-center justify-center">
+    <div className="w-screen mx-auto text-center">
+      <div className="w-[90%] h-20 mx-auto mb-6 bg-green-100 dark:bg-green-900/30 rounded-full flex items-center justify-center">
         <CheckCircle className="w-10 h-10 text-green-600 dark:text-green-400" />
       </div>
       <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">
@@ -241,8 +241,8 @@ const CheckoutForm = () => {
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-3 gap-8">
-          <div className="lg:col-span-2">
+        <div className="grid lg:grid-cols-8 xl:grid-cols-8 gap-8">
+          <div className="lg:col-span-5 xl:col-span-6">
             <div className="bg-white dark:bg-gray-800 rounded-2xl shadow-xl p-6 lg:p-8">
               <div className="flex items-center gap-3 mb-6">
                 <User className="h-6 w-6 text-blue-600" />
@@ -318,9 +318,7 @@ const CheckoutForm = () => {
               </div>
             </div>
           </div>
-
-          {/* Cart Summary */}
-          <div className="lg:col-span-1">
+          <div className="lg:col-span-3 xl:col-span-2">
             <div className="bg-white dark:bg-gray-800 rounded-2xl shadow-xl p-6 sticky top-4">
               <div className="flex items-center gap-3 mb-6">
                 <ShoppingCart className="h-6 w-6 text-blue-600" />
